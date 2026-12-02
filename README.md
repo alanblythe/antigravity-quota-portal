@@ -1,11 +1,9 @@
 # Antigravity Quota & Usage Management Portal
 
-> [!IMPORTANT]  
-> This project is not provided by Google and does not come with any support or warranties. This project serves as a proof of concept for how it's possible implement a quota system with Antigravity.  
-> Though functional, you may wish to change the design for increased reliability or feature detail.  
-
-> [!IMPORTANT]  
-> Accurate as of 10/12/2026  
+> [!IMPORTANT]
+> Accurate as of 10/12/2026.
+>
+> **Disclaimer:** I work for Google, but this is a personal open-source repository licensed under [Apache-2.0](LICENSE). This is not an officially supported Google product, and it is provided as-is without warranty.
 
 > [!NOTE]
 > **Per-Developer FinOps Governance Phase-Locked to GCP WTU Cycles**: Gemini Enterprise enforces Weighted Token Units (WTU) quota as a shared pool at the GCP workload project level (`Enterprise Plus` or `Enterprise Standard`). This portal reads live Cloud Monitoring WTU telemetry (`discoveryengine.googleapis.com/quota/ratev2/...`) across your monitored workload projects to phase-lock each developer's **Weekly Reset** to their licensed project's 7-day WTU sliding window (`window_start_time + 7d`), while enforcing granular per-developer USD quota targets via Cloud Identity groups (`antigravity-enabled@` and `antigravity-disabled@`) and BigQuery inference audit logs.
